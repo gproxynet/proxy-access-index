@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-02T06:40:02Z",
+  "generated_at": "2026-12-03T06:40:02Z",
   "unit": "percent of live pool that reaches the site",
   "network_mix_pct": {
-    "residential": 58.5,
-    "hosting": 40.0,
-    "mobile": 1.5
+    "residential": 50.4,
+    "hosting": 48.0,
+    "mobile": 1.6
   },
   "site_access": [
     {
       "site": "Google",
       "key": "google",
-      "pass_rate_pct": 30.3
+      "pass_rate_pct": 27.1
     },
     {
       "site": "YouTube",
       "key": "youtube",
-      "pass_rate_pct": 23.9
+      "pass_rate_pct": 20.4
     },
     {
       "site": "Instagram",
       "key": "instagram",
-      "pass_rate_pct": 21.6
+      "pass_rate_pct": 18.3
     },
     {
       "site": "TikTok",
       "key": "tiktok",
-      "pass_rate_pct": 22.8
+      "pass_rate_pct": 20.5
     },
     {
       "site": "LinkedIn",
       "key": "linkedin",
-      "pass_rate_pct": 23.9
+      "pass_rate_pct": 20.1
     },
     {
       "site": "X (Twitter)",
       "key": "x",
-      "pass_rate_pct": 15.6
+      "pass_rate_pct": 18.6
     },
     {
       "site": "Reddit",
       "key": "reddit",
-      "pass_rate_pct": 12.1
+      "pass_rate_pct": 6.0
     },
     {
       "site": "Facebook",
       "key": "facebook",
-      "pass_rate_pct": 2.1
+      "pass_rate_pct": 2.0
     },
     {
       "site": "Telegram",
       "key": "telegram",
-      "pass_rate_pct": 15.6
+      "pass_rate_pct": 12.2
     },
     {
       "site": "Qzone",
       "key": "qzone",
-      "pass_rate_pct": 24.1
+      "pass_rate_pct": 20.9
     },
     {
       "site": "VK",
@@ -65,22 +65,22 @@
     {
       "site": "OK.ru",
       "key": "ok",
-      "pass_rate_pct": 21.3
+      "pass_rate_pct": 18.0
     },
     {
       "site": "Mail.ru",
       "key": "mailru",
-      "pass_rate_pct": 9.7
+      "pass_rate_pct": 8.2
     },
     {
       "site": "Yandex",
       "key": "yandex",
-      "pass_rate_pct": 6.8
+      "pass_rate_pct": 6.4
     },
     {
       "site": "Avito",
       "key": "avito",
-      "pass_rate_pct": 4.5
+      "pass_rate_pct": 2.6
     }
   ]
 }
