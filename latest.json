@@ -1,62 +1,61 @@
 {
-  "generated_at": "2026-12-14T06:40:02Z",
+  "generated_at": "2026-12-15T06:40:02Z",
   "unit": "percent of live pool that reaches the site",
   "network_mix_pct": {
-    "hosting": 61.7,
-    "residential": 37.2,
-    "mobile": 0.6,
-    "unknown": 0.5
+    "hosting": 59.3,
+    "residential": 39.9,
+    "mobile": 0.8
   },
   "site_access": [
     {
       "site": "Google",
       "key": "google",
-      "pass_rate_pct": 15.7
+      "pass_rate_pct": 19.5
     },
     {
       "site": "YouTube",
       "key": "youtube",
-      "pass_rate_pct": 13.3
+      "pass_rate_pct": 15.8
     },
     {
       "site": "Instagram",
       "key": "instagram",
-      "pass_rate_pct": 10.3
+      "pass_rate_pct": 13.5
     },
     {
       "site": "TikTok",
       "key": "tiktok",
-      "pass_rate_pct": 18.7
+      "pass_rate_pct": 18.3
     },
     {
       "site": "LinkedIn",
       "key": "linkedin",
-      "pass_rate_pct": 14.5
+      "pass_rate_pct": 15.9
     },
     {
       "site": "X (Twitter)",
       "key": "x",
-      "pass_rate_pct": 18.7
+      "pass_rate_pct": 18.3
     },
     {
       "site": "Reddit",
       "key": "reddit",
-      "pass_rate_pct": 11.8
+      "pass_rate_pct": 15.3
     },
     {
       "site": "Facebook",
       "key": "facebook",
-      "pass_rate_pct": 0.8
+      "pass_rate_pct": 0.7
     },
     {
       "site": "Telegram",
       "key": "telegram",
-      "pass_rate_pct": 9.2
+      "pass_rate_pct": 10.6
     },
     {
       "site": "Qzone",
       "key": "qzone",
-      "pass_rate_pct": 9.2
+      "pass_rate_pct": 12.4
     },
     {
       "site": "VK",
@@ -66,22 +65,22 @@
     {
       "site": "OK.ru",
       "key": "ok",
-      "pass_rate_pct": 13.3
+      "pass_rate_pct": 15.4
     },
     {
       "site": "Mail.ru",
       "key": "mailru",
-      "pass_rate_pct": 4.8
+      "pass_rate_pct": 5.3
     },
     {
       "site": "Yandex",
       "key": "yandex",
-      "pass_rate_pct": 3.4
+      "pass_rate_pct": 3.5
     },
     {
       "site": "Avito",
       "key": "avito",
-      "pass_rate_pct": 2.7
+      "pass_rate_pct": 3.0
     }
   ]
 }
