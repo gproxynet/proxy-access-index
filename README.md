@@ -2,7 +2,7 @@
 
 What share of a live, continuously-rechecked proxy pool still gets through to each major website — measured every day, published as rates.
 
-**Updated:** 2026-12-19 06:40 UTC · **History:** 480 daily snapshots since 2025-04-09
+**Updated:** 2026-12-20 06:40 UTC · **History:** 481 daily snapshots since 2025-04-09
 
 Most proxy lists tell you an IP is *alive*. That is the easy part. What decides whether a scrape or an automation run works is whether the IP is still *accepted* by the site you are targeting. This dataset publishes that second number, so you can size a job before paying for it.
 
@@ -10,19 +10,19 @@ Most proxy lists tell you an IP is *alive*. That is the easy part. What decides 
 
 | Target site | Share of live pool that gets through |
 |---|---:|
-| X (Twitter) | 30.3% |
-| TikTok | 29.4% |
-| Google | 26.4% |
-| Reddit | 25.5% |
-| OK.ru | 24.8% |
-| YouTube | 24.2% |
-| LinkedIn | 23.5% |
-| Instagram | 20.5% |
-| Qzone | 17.7% |
-| Telegram | 17.6% |
-| Mail.ru | 7.5% |
-| Yandex | 5.8% |
-| Avito | 4.9% |
+| X (Twitter) | 25.4% |
+| TikTok | 20.5% |
+| Reddit | 19.7% |
+| Google | 17.5% |
+| OK.ru | 16.9% |
+| LinkedIn | 16.4% |
+| YouTube | 15.6% |
+| Instagram | 12.1% |
+| Qzone | 10.9% |
+| Telegram | 10.1% |
+| Mail.ru | 4.4% |
+| Avito | 3.1% |
+| Yandex | 3.0% |
 | Facebook | 1.1% |
 | VK | 0.0% |
 
@@ -32,9 +32,9 @@ These run the strictest proxy detection — datacenter IPs mostly bounce, so pla
 
 - **VK** — 0.0% of live proxies get through
 - **Facebook** — 1.1% of live proxies get through
-- **Avito** — 4.9% of live proxies get through
-- **Yandex** — 5.8% of live proxies get through
-- **Mail.ru** — 7.5% of live proxies get through
+- **Yandex** — 3.0% of live proxies get through
+- **Avito** — 3.1% of live proxies get through
+- **Mail.ru** — 4.4% of live proxies get through
 
 ## Datacenter vs residential vs mobile
 
@@ -42,9 +42,9 @@ The single biggest factor in whether a proxy survives a check is what kind of ne
 
 | Network type | Google | YouTube | Instagram | TikTok | LinkedIn | X (Twitter) |
 |---|---:|---:|---:|---:|---:|---:|
-| hosting | 11.3% | 11.5% | 5.8% | 20.9% | 11.6% | 23.1% |
-| residential | 43.0% | 38.0% | 36.7% | 38.5% | 36.6% | 38.0% |
-| mobile | 80.0% | 84.0% | 76.0% | 72.0% | 76.0% | 72.0% |
+| hosting | 9.1% | 9.3% | 4.4% | 17.6% | 11.0% | 25.6% |
+| residential | 30.0% | 24.3% | 22.9% | 24.2% | 23.7% | 24.6% |
+| mobile | 20.0% | 70.0% | 60.0% | 70.0% | 70.0% | 70.0% |
 
 All 15 targets: [`by-network-type.csv`](by-network-type.csv)
 
@@ -54,26 +54,26 @@ Pass rates differ by where the IP is. Countries are listed only where the sample
 
 | Country | Google | Instagram | TikTok | LinkedIn |
 |---|---:|---:|---:|---:|
-| United States (US) | 16.8% | 6.9% | 17.7% | 10.3% |
-| Indonesia (ID) | 52.7% | 51.8% | 55.9% | 48.4% |
-| India (IN) | 32.1% | 23.3% | 27.0% | 22.8% |
-| Brazil (BR) | 30.2% | 16.1% | 30.7% | 22.4% |
-| Canada (CA) | 7.4% | 2.9% | 24.6% | 8.6% |
-| Australia (AU) | 2.9% | 1.2% | 31.8% | 15.0% |
-| Thailand (TH) | 51.2% | 54.2% | 56.6% | 49.4% |
-| Spain (ES) | 5.1% | 1.9% | 17.1% | 11.4% |
-| Mexico (MX) | 20.0% | 14.2% | 24.5% | 21.9% |
-| Germany (DE) | 16.3% | 11.9% | 20.7% | 11.9% |
-| Japan (JP) | 14.8% | 5.2% | 23.7% | 16.3% |
-| Singapore (SG) | 14.1% | 7.8% | 21.1% | 11.7% |
-| Türkiye (TR) | 16.9% | 14.4% | 16.1% | 13.6% |
-| Colombia (CO) | 32.7% | 31.6% | 31.6% | 33.7% |
-| Hong Kong (HK) | 16.3% | 15.2% | 20.7% | 17.4% |
-| China (CN) | 1.1% | 0.0% | 0.0% | 14.3% |
-| South Africa (ZA) | 16.9% | 12.4% | 24.7% | 16.9% |
-| South Korea (KR) | 6.6% | 2.6% | 26.3% | 10.5% |
-| Russia (RU) | 47.4% | 6.6% | 27.6% | 9.2% |
-| Israel (IL) | 5.5% | 1.4% | 26.0% | 5.5% |
+| United States (US) | 14.6% | 6.2% | 13.4% | 10.3% |
+| Indonesia (ID) | 38.7% | 37.7% | 40.1% | 37.0% |
+| India (IN) | 19.1% | 11.9% | 14.9% | 14.4% |
+| Brazil (BR) | 24.3% | 11.9% | 23.8% | 15.1% |
+| Australia (AU) | 0.6% | 0.6% | 22.0% | 14.1% |
+| Spain (ES) | 1.8% | 1.2% | 18.3% | 9.1% |
+| Canada (CA) | 9.8% | 0.7% | 19.0% | 9.2% |
+| Germany (DE) | 8.9% | 5.9% | 14.8% | 7.4% |
+| Japan (JP) | 12.7% | 5.2% | 22.4% | 16.4% |
+| Thailand (TH) | 46.2% | 40.9% | 46.2% | 40.9% |
+| Mexico (MX) | 10.5% | 7.3% | 21.0% | 12.9% |
+| Singapore (SG) | 14.5% | 6.5% | 17.7% | 10.5% |
+| Türkiye (TR) | 7.1% | 2.0% | 3.0% | 1.0% |
+| Israel (IL) | 4.0% | 3.0% | 17.2% | 10.1% |
+| China (CN) | 1.1% | 0.0% | 0.0% | 10.5% |
+| Hong Kong (HK) | 23.4% | 12.8% | 16.0% | 19.1% |
+| South Africa (ZA) | 9.8% | 2.2% | 18.5% | 9.8% |
+| South Korea (KR) | 3.8% | 1.3% | 21.5% | 11.4% |
+| Russia (RU) | 31.9% | 5.6% | 18.1% | 5.6% |
+| Colombia (CO) | 15.2% | 15.2% | 18.2% | 16.7% |
 
 All 15 targets × 40 countries: [`by-country.csv`](by-country.csv)
 
@@ -85,7 +85,7 @@ All 15 targets × 40 countries: [`by-country.csv`](by-country.csv)
 | [`site-access-latest.csv`](site-access-latest.csv) | pass rate per target site |
 | [`by-country.csv`](by-country.csv) | pass rate per site, per country |
 | [`by-network-type.csv`](by-network-type.csv) | residential vs mobile vs datacenter |
-| [`history.csv`](history.csv) | 480 daily snapshots since 2025-04-09 |
+| [`history.csv`](history.csv) | 481 daily snapshots since 2025-04-09 |
 
 ```bash
 curl -s https://raw.githubusercontent.com/gproxynet/proxy-access-index/main/latest.json
