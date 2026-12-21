@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-20T06:40:02Z",
+  "generated_at": "2026-12-21T06:40:01Z",
   "unit": "percent of live pool that reaches the site",
   "network_mix_pct": {
-    "hosting": 59.6,
-    "residential": 39.9,
-    "mobile": 0.5
+    "hosting": 65.7,
+    "residential": 33.9,
+    "mobile": 0.4
   },
   "site_access": [
     {
       "site": "Google",
       "key": "google",
-      "pass_rate_pct": 17.5
+      "pass_rate_pct": 16.8
     },
     {
       "site": "YouTube",
       "key": "youtube",
-      "pass_rate_pct": 15.6
+      "pass_rate_pct": 14.6
     },
     {
       "site": "Instagram",
       "key": "instagram",
-      "pass_rate_pct": 12.1
+      "pass_rate_pct": 11.0
     },
     {
       "site": "TikTok",
       "key": "tiktok",
-      "pass_rate_pct": 20.5
+      "pass_rate_pct": 20.3
     },
     {
       "site": "LinkedIn",
@@ -35,27 +35,27 @@
     {
       "site": "X (Twitter)",
       "key": "x",
-      "pass_rate_pct": 25.4
+      "pass_rate_pct": 25.6
     },
     {
       "site": "Reddit",
       "key": "reddit",
-      "pass_rate_pct": 19.7
+      "pass_rate_pct": 20.6
     },
     {
       "site": "Facebook",
       "key": "facebook",
-      "pass_rate_pct": 1.1
+      "pass_rate_pct": 0.7
     },
     {
       "site": "Telegram",
       "key": "telegram",
-      "pass_rate_pct": 10.1
+      "pass_rate_pct": 10.6
     },
     {
       "site": "Qzone",
       "key": "qzone",
-      "pass_rate_pct": 10.9
+      "pass_rate_pct": 9.8
     },
     {
       "site": "VK",
@@ -70,17 +70,17 @@
     {
       "site": "Mail.ru",
       "key": "mailru",
-      "pass_rate_pct": 4.4
+      "pass_rate_pct": 3.8
     },
     {
       "site": "Yandex",
       "key": "yandex",
-      "pass_rate_pct": 3.0
+      "pass_rate_pct": 3.2
     },
     {
       "site": "Avito",
       "key": "avito",
-      "pass_rate_pct": 3.1
+      "pass_rate_pct": 2.8
     }
   ]
 }
